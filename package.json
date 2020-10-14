@@ -3,9 +3,9 @@
   "private": true,
   "license": "MIT",
   "scripts": {
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "clean": "gatsby clean",
-    "dev": "gatsby develop"
+    "dev": "node init && gatsby develop"
   },
   "dependencies": {
     "@sindresorhus/slugify": "^1.1.0",
